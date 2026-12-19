@@ -20,7 +20,7 @@ passages, compare books, save research material, and export results.
 - Save searches, book notes, tags, and passage collections.
 - Export results as Markdown, CSV, or HTML.
 - Switch between light and dark themes.
-- NOTE: Mentat is built to work with Markdown; you can find a eBook to Markdown converter here: 
+- NOTE: Mentat is built to work with Markdown; you can find a eBook to Markdown converter here: https://github.com/MythosNoir/night-shift-book-to-markdown
 
 ## Requirements
 
