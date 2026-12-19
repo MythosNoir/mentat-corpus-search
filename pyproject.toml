@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "mentat-corpus-search"
+version = "0.1.0"
+description = "A local desktop application for searching Markdown corpora."
+readme = "README.md"
+requires-python = ">=3.15"
+license = "MIT"
+dependencies = []
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["corpus_search*"]

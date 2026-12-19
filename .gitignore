@@ -1,0 +1,30 @@
+﻿# Python caches and bytecode
+__pycache__/
+*.py[cod]
+
+# Virtual environments
+.venv/
+venv/
+
+# Local settings and secrets
+.env
+.env.*
+
+# Local databases and their SQLite sidecar files
+*.sqlite
+*.sqlite3
+*.db
+*.db-wal
+*.db-shm
+
+# Logs, exports, and build output
+*.log
+local_corpus/
+local_exports/
+build/
+dist/
+# Ignore setuptools metadata created by editable install
+*.egg-info/
+
+# Local edit backups
+*.bak
