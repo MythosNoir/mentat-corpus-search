@@ -1,5 +1,23 @@
 ﻿# Mentat
 
+                .
+              /=\\
+             /===\ \
+            /=====\' \
+           /=======\'' \
+          /=========\ ' '\
+         /===========\''   \
+        /=============\ ' '  \
+       /===============\   ''  \
+      /=================\' ' ' ' \
+     /===================\' ' '  ' \
+    /=====================\' '   ' ' \
+   /=======================\  '   ' /
+  /=========================\   ' /
+ /===========================\'  /
+/=============================\/
+
+
 Mentat is a local desktop research tool for searching Markdown corpora. It
 builds and updates a separate search database, and provides tools to review
 passages, compare books, save research material, and export results.
