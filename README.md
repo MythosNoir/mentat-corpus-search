@@ -37,6 +37,7 @@ macOS / Linux users: Run this from the repository root:
 
 `python3.15 -m corpus_search.main`
 
+NOTE: app is untested in macOS / Linux; if you find bugs please let me know. 
 
 ## Your corpus and database
 
